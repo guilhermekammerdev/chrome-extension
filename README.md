@@ -78,3 +78,7 @@ Como a empresa usa Chrome gerenciado e ainda não possui logs de autenticação,
 4. **Auditoria corporativa:** acrescentar ingestão autenticada, identidade corporativa, retenção, controle de acesso e proteção contra alteração no servidor. O MVP atual mantém somente a interface e o registro local.
 
 Sem uma fonte verificável, não é possível prometer uma lista completa e confiável de todos os sites que usaram o certificado ou reutilizaram sua autenticação.
+
+## Projeto separado neste repositório
+
+A pasta [`soc/`](soc/README.md) contém um SOC local para Windows Server. Ele é independente da extensão.

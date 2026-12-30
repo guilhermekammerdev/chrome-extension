@@ -1,0 +1,1 @@
+@{ ModuleVersion = '1.0'; RootModule = 'SocStub.psm1'; FunctionsToExport = 'Get-NetFirewallRule', 'New-NetFirewallRule', 'Set-NetFirewallRule', 'Remove-NetFirewallRule', 'Get-NetFirewallProfile', 'Get-WinEvent' }

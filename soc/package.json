@@ -1,0 +1,12 @@
+{
+  "name": "soc-windows",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SOC local para Windows Server: detecção, resposta e painel.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js"
+  }
+}

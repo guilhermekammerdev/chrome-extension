@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOC · Servidor</title>
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<form id="login" hidden>
+  <h1>SOC do servidor</h1>
+  <label for="token">Token de acesso</label>
+  <input id="token" type="password" autocomplete="current-password" required>
+  <button>Entrar</button>
+  <p id="login-error" role="alert"></p>
+</form>
+<div id="app" hidden>
+  <header>
+    <h1>SOC do servidor</h1>
+    <p id="mode"></p>
+    <button id="logout" class="quiet">Sair</button>
+  </header>
+  <p id="message" role="status"></p>
+  <section id="summary" aria-label="Resumo"></section>
+  <nav role="tablist" aria-label="Seções">
+    <button role="tab" id="tab-alerts" aria-controls="alerts" data-tab="alerts">Alertas</button>
+    <button role="tab" id="tab-blocks" aria-controls="blocks" data-tab="blocks">Bloqueios</button>
+    <button role="tab" id="tab-health" aria-controls="health" data-tab="health">Saúde do SOC</button>
+    <button role="tab" id="tab-audit" aria-controls="audit" data-tab="audit">Registro de ações</button>
+  </nav>
+  <main>
+    <section id="alerts" role="tabpanel" aria-labelledby="tab-alerts">
+      <label class="filter">Mostrar
+        <select id="filter">
+          <option value="active">Não encerrados</option>
+          <option value="closed">Encerrados</option>
+          <option value="all">Todos</option>
+        </select>
+      </label>
+      <div id="alert-list"></div>
+    </section>
+    <section id="blocks" role="tabpanel" aria-labelledby="tab-blocks" hidden>
+      <form id="block-form">
+        <label>Endereço IP <input id="block-ip" required placeholder="203.0.113.10"></label>
+        <label>Motivo <input id="block-reason" maxlength="200"></label>
+        <label>Horas <input id="block-hours" type="number" min="1" max="8760" value="24" required></label>
+        <button>Bloquear</button>
+      </form>
+      <div class="scroll" id="block-list"></div>
+    </section>
+    <section id="health" role="tabpanel" aria-labelledby="tab-health" hidden><div class="scroll" id="health-list"></div></section>
+    <section id="audit" role="tabpanel" aria-labelledby="tab-audit" hidden><div class="scroll" id="audit-list"></div></section>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "mode": "observe",
+  "dataDir": "C:\\ProgramData\\SOC\\data",
+  "dashboard": { "host": "127.0.0.1", "port": 8787 },
+  "webLogs": [
+    { "type": "iis", "path": "C:\\inetpub\\logs\\LogFiles" }
+  ],
+  "webRoots": ["C:\\inetpub\\wwwroot"],
+  "neverBlock": [],
+  "trustedProxies": [],
+  "loginPaths": ["/login", "/api/login"],
+  "notify": { "url": "", "format": "slack", "minSeverity": "high" }
+}
